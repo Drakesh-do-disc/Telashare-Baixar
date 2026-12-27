@@ -1,0 +1,2 @@
+{ "versao": "0.3.1",
+  "arquivos": { "Telashare.exe": { "bytes": 636416, "sha256": "4a3108a79f0273412e3376e667fd461e7997927f20c4a35d7208cc2ccdab8381" }, "WebView2Loader.dll": { "bytes": 195440, "sha256": "dd047a017443d2464760e48a135908e95a87d4b2a08e12e2b60ce54d94596044" } } }
